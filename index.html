@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:wght@500&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick-theme.css"/>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel/slick/slick.min.js"></script>
+
+    <style>
+        body{
+            font-family: 'Montserrat', sans-serif !important;
+            padding: 0px;
+            margin: 0px;
+            overflow-x: hidden;
+        }
+
+        body img{
+            max-width: 100%;
+            height: auto;
+        }
+
+        .header-section .logo{
+            width: 150px;
+        }
+
+        .header-section{
+            background-color: #fff;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            border-bottom: 1px solid #000;
+            z-index: 10000;
+            position: relative;
+        }
+
+        .nav-icon{
+            display: none !important;
+        }
+
+        .nav-links{
+            list-style: none;
+            margin-bottom: 0px;
+        }
+        .nav-links li .contact{
+            padding: 14px 42px;
+            background-color: #000;
+            color: #fff;
+            border-radius: 5px;
+            margin-left: 30px;
+        }
+        .nav-links li a{
+            text-decoration: none;
+            color: #000;
+            font-weight: 600;
+        }
+
+        .first-section{
+            padding: 70px 0px;
+        }
+
+        .service-section{
+            padding: 15px 30px;
+        }
+
+        .right-div{
+            font-size: 80px;
+            opacity: 0.05;
+            font-weight: bolder;
+        }
+        .btn-expert{
+            padding: 12px 50px;
+            background-color: black;
+            color: #fff;
+            text-transform: uppercase;
+            border: none;
+            border: 1px solid black;
+        }
+        .btn-expert:hover{
+            padding: 12px 50px;
+            background-color: transparent;
+            color: #000;
+            border: 1px solid black;
+        }
+        .service-section .bookstore-img img{
+            padding-bottom: 30px;
+        }
+        .work-section{
+            background-color: #f4f4f4;
+        }
+        .pub-sec-left{
+            background-color: #000;
+            border-radius: 5px;
+            padding: 20px 20px;
+            height: auto;
+            max-width: 350px;
+        }
+        .pub-sec-left h3{
+            font-weight: 800;
+            color: #fff;
+            font-size: 20px;
+        }
+        .pub-sec-left p{
+            color: #fff;
+        }
+
+        .pub-sec-left button{
+            border: 1px solid #fff;
+            background-color: #fff;
+            padding: 15px 40px;
+            color: #000;
+            transition: all 0.3 ease-in-out;
+        }
+        .pub-sec-left button:hover{
+            border: 1px solid #fff;
+            background-color: transparent;
+            color: #fff;
+        }
+
+        .pub-sec-right{
+            background-color: #fff;
+            border-radius: 5px;
+            padding: 20px 20px;
+            height: auto;
+            max-width: 350px;
+            border: 1px solid #969696;
+            
+        }
+        .pub-sec-right h3{
+            font-weight: 800;
+            color: #000;
+            font-size: 20px;
+        }
+        .pub-sec-right p{
+            color: #000;
+        }
+
+        .pub-sec-right button{
+            border: 1px solid #000;
+            background-color: #000;
+            padding: 15px 40px;
+            color: #fff;
+            transition: all 0.3 ease-in-out;
+        }
+        .pub-sec-right button:hover{
+            border: 1px solid #000;
+            background-color: transparent;
+            color: #000;
+        }
+        .publishing-section{
+            padding: 60px;
+        }
+        .get-started-section h1{
+            font-size: 40px;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: #292b2c;
+        }
+        .get-started-section h6{
+            font-size: 20px;
+            text-transform: uppercase;
+            font-weight: 600;
+            color: #292b2c;
+        }
+
+        .footer-section{
+            background-image: url('./assets/footer.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            padding: 3rem;
+        }
+
+        .footer-section .part1{
+            padding-bottom: 80px;
+        }
+        .footer-section .part2{
+            padding-top: 80px;
+            padding-bottom: 0px;
+        }
+        .footer-section .part3{
+            padding-top: 30px;
+            color: #fff;
+            text-align: center;
+            padding-bottom: 0px;
+        }
+        .footer-section .part3 p{
+            padding-top: 50px;
+        }
+
+        .footer-section h3{
+            font-size: 20px;
+            font-weight: bolder;
+            text-align: left;
+            line-height: 30px;
+        }
+        .footer-section ul{
+            text-align: left;
+            padding-left: 0px;
+        }
+        .footer-section ul li{
+            list-style: none;
+            line-height: 30px;
+        }
+        .footer-section ul li a{
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            line-height: 20px;
+            font-size: 16px;
+        }
+
+        .footer-section .part2 ul{
+            text-align: right;
+        }
+        .footer-section .part2 ul li a{
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            line-height: 20px;
+            font-size: 16px;
+        }
+        .logo-div{
+            /* text-align: center; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .footer-logo{
+            width: 125px;
+            filter: invert(1) !important;
+        }
+        .footer-icon{
+            font-size: 15px;
+            background-color: #fff;
+            border-radius: 100%;
+            width: 40px;
+            height: 40px;
+            color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .footer-icon .fa{
+            color: #000;
+        }
+
+        .footer-icon:hover{
+            background-color: transparent;
+            color: #fff;
+            border: 1px solid #fff;
+        }
+        .footer-icon:hover .fa{
+            color: #fff;
+        }
+        .reviews h1{
+            font-weight: bold;
+        }
+        .mobile-nav{
+            position: absolute;
+               background-color: #292b2c;
+            color: #fff;
+            width: 100%;
+            height: 100vh;
+            left: -100%;
+            top: 0%;
+            transition: left 0.5s ease;
+        }
+        
+       
+    </style>
+
+<!-- Mobile Responsive -->
+    <style>
+    @media (max-width: 450px) {
+        .header-section .logo{
+            width: 100px;
+        }
+        .header-section .nav-links{
+           display: none !important;
+        }
+        .nav-icon{
+            display: block !important;
+            font-size: 25px;
+            position: absolute;
+            right: 30px;
+            top: 20px;
+            z-index: 99999;
+        }
+         .nav-icon .fa-times{
+            color: #fff;
+        }
+        .first-section{
+            padding: 50px 0px;
+        }
+        .pub-sec-left{
+            margin-bottom: 30px;
+        }
+        .btn-expert{
+            width: 100% !important;
+        }
+        .p-4 {
+            padding: 0px !important;
+        }
+        .mb-4 {
+            margin-bottom: 0px !important;
+        }
+        .work-section h3 {
+            font-size:17px;
+            font-weight: bold;
+        }
+        .publishing-section {
+            padding: 10px;
+        }
+        .publishing-section h1{
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+        .justify-center-imp{
+            justify-content: center !important;
+        }
+        
+        .mobile-nav.active{
+            left: 0%;
+            opacity: 1;  
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+       
+        .mobile-nav-links{
+            list-style: none;
+        }
+        .mobile-nav-links li a{
+            list-style: none;
+            color: #fff;
+            text-decoration: none;
+            line-height: 40px;
+            text-transform: uppercase;
+            font-weight: bolder;
+        }
+        .get-started-section h1 {
+            font-size: 30px;
+            line-height: 50px;
+        }
+    }
+    </style>
+
+    <style>
+
+    .review-text {
+        font-size: 17px;
+        text-align: center;
+        font-family: 'Raleway';
+        font-weight: 500;
+        /* padding: 20px 60px; */
+        line-height: 29px;
+        font-style: italic;
+    }
+
+    .review-author {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .author-info {
+        text-align: left;
+    }
+
+    .author-info h4 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 600;
+        color: #333;
+    }
+
+    /* Slick Slider Customization */
+    .slick-track {
+        display: flex !important;
+        align-items: stretch;
+    }
+
+    .slick-slide {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .slider-container {
+            width: 90%;
+        }
+    }
+</style>
+    
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header-section text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-start">
+                    <div class="logo">
+                        <img src="./assets/logo-01.png" alt="">
+                    </div>
+                </div>
+                <div class="col-md-6 d-flex align-items-center">
+
+                    <ul class="d-flex align-items-center justify-content-center nav-links gap-4">
+                        <li><a href="">Home</a></li>
+                        <li><a href="">About</a></li>
+                        <li><a href="">Services</a></li>
+                        <li><a href="" class="contact">Contact Us</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center justify-content-right nav-icon">
+                        <i class="fa fa-bars nav-toggle-icon"></i>
+                    </div>
+                </div>
+
+                <div class="mobile-nav">
+                    <ul class="mobile-nav-links">
+                        <li><a href="">Home</a></li>
+                        <li><a href="">About</a></li>
+                        <li><a href="">Services</a></li>
+                        <li><a href="" class="contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+
+<script>
+$(document).ready(function () {
+    $('.nav-toggle-icon').click(function () {
+        $(this).toggleClass('fa-bars fa-times');
+        $('.mobile-nav').toggleClass('active');
+    });
+});
+
+</script>
+
+
+    <!-- Who We Are -->
+    <section class="text-center first-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>WHO WE ARE ?</h2>
+                    <p>We are not just publishers; we are storytellers with a passion for narratives that leave an indelible mark on hearts and minds.</p>
+                    <p>At McGilligan Publishing, our identity is woven into the fabric of diversity and excellence. We are dedicated to discovering and nurturing voices that challenge, inspire, and transport readers to new realms of imagination. As curators of literary experiences, we embrace both seasoned and emerging writers, providing a platform where stories flourish. Committed to quality, innovation, and the enduring power of a well-told story, we champion authors and their narratives, ensuring each book reflects the authenticity of its creator.</p>
+                    <img src="./assets/laptop.png" alt="">
+                    <button class="btn btn-expert mt-4">Chat with our experts</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <!-- Services -->
+    <section class="service-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center mb-4 mt-4">
+                    <h2>OUR SERVICES</h2>
+                    <p>At McGilligan, we offer a suite of services designed to elevate your manuscript into a literary masterpiece. From the initial stages of editing to the final steps of marketing, we provide comprehensive support to help bring your vision to life.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4 p-4">
+                    <div class="top-div d-flex align-items-center justify-content-between">
+                        <div class="left-div">
+                            <img src="https://ashberypublishing.info/assets/images/serve1.png" alt="Book Writing">
+                            <h3>Book Writing</h3>
+                        </div>
+                        <div class="right-div">
+                            <span>01</span>
+                        </div>
+                    </div>
+                    <div class="bottom-div">
+                        <p>Got an idea that’s bursting to be told? Our friendly ghostwriters are like your secret superheroes, turning your thoughts into a story that shines. Fiction, memoirs, or self-help—whatever your genre, we make it happen in a way that feels like you.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <div class="top-div d-flex align-items-center justify-content-between">
+                        <div class="left-div">
+                            <img src="https://ashberypublishing.info/assets/images/serve1.png" alt="Book Writing">
+                            <h3>Book Writing</h3>
+                        </div>
+                        <div class="right-div">
+                            <span>01</span>
+                        </div>
+                    </div>
+                    <div class="bottom-div">
+                        <p>Got an idea that’s bursting to be told? Our friendly ghostwriters are like your secret superheroes, turning your thoughts into a story that shines. Fiction, memoirs, or self-help—whatever your genre, we make it happen in a way that feels like you.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <div class="top-div d-flex align-items-center justify-content-between">
+                        <div class="left-div">
+                            <img src="https://ashberypublishing.info/assets/images/serve1.png" alt="Book Writing">
+                            <h3>Book Writing</h3>
+                        </div>
+                        <div class="right-div">
+                            <span>01</span>
+                        </div>
+                    </div>
+                    <div class="bottom-div">
+                        <p>Got an idea that’s bursting to be told? Our friendly ghostwriters are like your secret superheroes, turning your thoughts into a story that shines. Fiction, memoirs, or self-help—whatever your genre, we make it happen in a way that feels like you.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <div class="top-div d-flex align-items-center justify-content-between">
+                        <div class="left-div">
+                            <img src="https://ashberypublishing.info/assets/images/serve1.png" alt="Book Writing">
+                            <h3>Book Writing</h3>
+                        </div>
+                        <div class="right-div">
+                            <span>01</span>
+                        </div>
+                    </div>
+                    <div class="bottom-div">
+                        <p>Got an idea that’s bursting to be told? Our friendly ghostwriters are like your secret superheroes, turning your thoughts into a story that shines. Fiction, memoirs, or self-help—whatever your genre, we make it happen in a way that feels like you.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <div class="top-div d-flex align-items-center justify-content-between">
+                        <div class="left-div">
+                            <img src="https://ashberypublishing.info/assets/images/serve1.png" alt="Book Writing">
+                            <h3>Book Writing</h3>
+                        </div>
+                        <div class="right-div">
+                            <span>01</span>
+                        </div>
+                    </div>
+                    <div class="bottom-div">
+                        <p>Got an idea that’s bursting to be told? Our friendly ghostwriters are like your secret superheroes, turning your thoughts into a story that shines. Fiction, memoirs, or self-help—whatever your genre, we make it happen in a way that feels like you.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <div class="top-div d-flex align-items-center justify-content-between">
+                        <div class="left-div">
+                            <img src="https://ashberypublishing.info/assets/images/serve1.png" alt="Book Writing">
+                            <h3>Book Writing</h3>
+                        </div>
+                        <div class="right-div">
+                            <span>01</span>
+                        </div>
+                    </div>
+                    <div class="bottom-div">
+                        <p>Got an idea that’s bursting to be told? Our friendly ghostwriters are like your secret superheroes, turning your thoughts into a story that shines. Fiction, memoirs, or self-help—whatever your genre, we make it happen in a way that feels like you.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+        <!-- Book Store -->
+    <section class="service-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center mb-4 mt-4">
+                    <h2>BOOK STORE</h2>
+                    <p>Discover the extraordinary within the ordinary, explore fresh perspectives, and embark on a literary journey with McGilligan Publishing. Welcome to a haven for book lovers, where every page turns into an unforgettable experience</p>
+                </div>
+            </div>
+            <div class="row bookstore-img">
+                <div class="col-6 col-lg-3">
+                    <img src="./assets/1.jpg">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img src="./assets/2.jpg">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img src="./assets/3.jpg">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img src="./assets/4.jpg">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img src="./assets/5.jpg">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img src="./assets/6.jpg">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img src="./assets/7.jpg">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img src="./assets/8.jpg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How We Work -->
+    <section class="service-section work-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center mb-4 mt-4">
+                    <h2>HOW WE WORK</h2>
+                    <p>Here’s how McGilligan Publishing turns your manuscript into a masterpiece:</p>
+                </div>
+            </div>
+            <div class="row">
+
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+                <div class="col-md-4 mb-4 p-4">
+                    <h3>1. Submission</h3>
+                    <p>Authors submit their manuscripts for review, marking the first step in a collaborative journey.</p>
+                </div>
+
+                <img src="./assets/all-book-pell.png" alt="">
+
+            </div>
+        </div>
+    </section>
+
+    <!-- How We Work -->
+    <section class="service-section publishing-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center mb-4 mt-4">
+                    <h1>McGilligan Publishing for indie authors and publishing companies</h1>
+                </div>
+            </div>
+            <div class="row d-flex justify-content-between">
+
+                <div class="col-md-6 d-flex justify-content-end justify-center-imp">
+                    <div class="pub-sec-left text-center">
+                        <h3>Are you a Publisher?</h3>
+                        <p>We help you get started with the publishing process.</p>
+                        <img src="./assets/father.png" alt="">
+                        <button class="btn btn-expert">Book Consultation</button>
+                    </div>
+                </div>
+
+                <div class="col-md-6 d-flex justify-content-start justify-center-imp">
+                    <div class="pub-sec-right text-center">
+                        <h3>Are you a Publisher?</h3>
+                        <p>We help you get started with the publishing process.</p>
+                        <img src="./assets/father2.png" alt="">
+                        <button class="btn btn-expert">Book Consultation</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+        <!-- Get Started -->
+    <section class="service-section get-started-section work-section">
+        <div class="container">
+
+            <div class="row d-flex align-items-center">
+                <div class="col-md-4">
+                    <img src="./assets/new-book.png" width="400px" alt="">
+                </div>
+                <div class="col-md-8 text-end">
+                    <h6>Get Started Today</h6>
+                    <h1>Hire our services and take the first step toward your publishing ambition with McGilligan Publishing!</h1>
+                    <button class="btn btn-expert mt-2">Let's Get Started</button>
+                    <button class="btn btn-expert mt-2">Call Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="service-section reviews">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center mb-4 mt-4">
+                    <h1>OUR HAPPY CLIENTS</h1>
+                </div>
+
+                <div class="slider-container">
+                    <div class="your-slider">
+                        <!-- Review 1 -->
+                        <div class="review-card">
+                            <div class="review-card-inner">
+                            <p class="review-text">I had a seamless first book launch experience with MCG Publishers. The book was published in an orderly and seamless manner. Although they did a good job with what they had, I only wish they had offered more personalization possibilities.</p>
+                                <div class="review-author">
+                                    <div class="author-info">
+                                        <h4>John Doe</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review 1 -->
+                        <div class="review-card">
+                            <div class="review-card-inner">
+                            <p class="review-text">I had a seamless first book launch experience with MCG Publishers. The book was published in an orderly and seamless manner. Although they did a good job with what they had, I only wish they had offered more personalization possibilities.</p>
+                                <div class="review-author">
+                                    <div class="author-info">
+                                        <h4>John Doe</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                                                    <!-- Review 1 -->
+                        <div class="review-card">
+                            <div class="review-card-inner">
+                            <p class="review-text">I had a seamless first book launch experience with MCG Publishers. The book was published in an orderly and seamless manner. Although they did a good job with what they had, I only wish they had offered more personalization possibilities.</p>
+                                <div class="review-author">
+                                    <div class="author-info">
+                                        <h4>John Doe</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                                                    <!-- Review 1 -->
+                        <div class="review-card">
+                            <div class="review-card-inner">
+                            <p class="review-text">I had a seamless first book launch experience with MCG Publishers. The book was published in an orderly and seamless manner. Although they did a good job with what they had, I only wish they had offered more personalization possibilities.</p>
+                                <div class="review-author">
+                                    <div class="author-info">
+                                        <h4>John Doe</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="service-section footer-section">
+        <div class="container">
+            <div class="row part1">
+                <div class="col-lg-4 col-6">
+                    <h3>Quick Links</h3>
+                    <div>
+                        <ul>
+                            <li><a href="">Home</a></li>
+                            <li><a href="">About Us</a></li>
+                            <li><a href="">Services</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-6">
+                    <h3>Services</h3>
+                    <div>
+                        <ul>
+                            <li><a href="">Book Writing Services</a></li>
+                            <li><a href="">Publishing</a></li>
+                            <li><a href="">Illustration Design</a></li>
+                            <li><a href="">Book Editing</a></li>
+                            <li><a href="">Book Marketing</a></li>
+                            <li><a href="">Book Coaching</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-6">
+                    <h3>Help</h3>
+                    <div>
+                        <ul>
+                            <li><a href="">Terms And conditions</a></li>
+                            <li><a href="">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row part2">
+                <div class="col-md-4">
+                    <ul>
+                        <li><a href="">3707 Cypress Creek Pkwy Ste 310 #505 Houston, TX 77068</a></li>
+                        <li><a href="tel:(855) 385-2040">(855) 385-2040</a></li>
+                        <li><a href="mailto:sales@mcgilliganpublishing.com">sales@mcgilliganpublishing.com</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 logo-div">
+                    <img src="./assets/logo-01.png" class="footer-logo">
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex align-items-center justify-content-center gap-2 h-100">
+                        <div class="footer-icon">
+                            <a href="https://www.facebook.com/McGilliganpublishing/" >
+                                <span class="fa fa-facebook"></span>
+                            </a>
+                        </div>
+                        <div class="footer-icon">
+                            <a href="https://www.facebook.com/McGilliganpublishing/" >
+                                <span class="fa fa-instagram"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row part3">
+                <div class="col-md-12">
+                    <hr>
+                    <p>Copyright © 2025 Book Publishing Group LLC All Rights Reserved.</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+<script>
+    $(document).ready(function(){
+        $('.your-slider').slick({
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            dots: true,
+            arrows: false,
+            infinite: true,
+            adaptiveHeight: false // Turn this off since we're handling height manually
+        });
+
+        function adjustSliderHeight() {
+            let maxHeight = 0;
+            $('.your-slider .slick-active').each(function () { // Only check visible slides
+            let slideHeight = $(this).outerHeight();
+            if (slideHeight > maxHeight) {
+                maxHeight = slideHeight;
+            }
+            });
+            $('.your-slider .slick-list').height(maxHeight);
+        }
+
+        $('.your-slider').on('setPosition', function () {
+            adjustSliderHeight();
+        });
+
+        $(window).on('resize', function () {
+            adjustSliderHeight();
+        });
+
+        // Initial adjustment after slider loads
+        setTimeout(adjustSliderHeight, 500);
+    });
+</script>
+
+
+    </body>
+</html>
